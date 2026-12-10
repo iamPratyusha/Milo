@@ -12,18 +12,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${base}/`, lastModified },
-    { url: `${base}/how-it-works/`, lastModified },
+    { url: `${base}/how-it-works`, lastModified },
   ];
 
   const gpuRoutes: MetadataRoute.Sitemap = [...gpusData, ...chipsData].map(
     (item) => ({
-      url: `${base}/gpu/${item.id}/`,
+      url: `${base}/gpu/${item.id}`,
       lastModified,
     }),
   );
 
   const modelRoutes: MetadataRoute.Sitemap = modelsData.map((model) => ({
-    url: `${base}/model/${modelTagToSlug(model.tag)}/`,
+    url: `${base}/model/${modelTagToSlug(model.tag)}`,
     lastModified,
   }));
 
