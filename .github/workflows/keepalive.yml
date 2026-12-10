@@ -1,0 +1,35 @@
+name: Keepalive
+
+# GitHub disables scheduled workflows after 60 days without repository activity.
+# The weekly catalog refresh only commits when the data is actually stale, so it
+# can stay quiet for longer than that and let the schedule lapse. This writes a
+# dated heartbeat every 30 days, which keeps the repository active.
+on:
+  schedule:
+    # 06:00 UTC on the 1st of every month
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+# Least privilege: only need write access to push the heartbeat back.
+permissions:
+  contents: write
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Commit heartbeat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .github/last-keepalive
+          git add .github/last-keepalive
+          git commit -m "chore: keepalive"
+          git push origin "HEAD:${{ github.ref_name }}"
