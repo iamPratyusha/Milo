@@ -40,10 +40,9 @@ export const site = {
   tagline: "Find the AI that fits your computer.",
   description:
     "Check which local LLMs fit your GPU, Apple Silicon, or CPU memory and estimate real token speed in your browser. Specs never leave your device.",
-  url: "https://localmodelchecker.dev",
-  repoUrl: "https://github.com/local-model-checker/local-model-checker",
-  issueUrlBase:
-    "https://github.com/local-model-checker/local-model-checker/issues/new",
+  url: "https://milo-csb.pages.dev",
+  repoUrl: "https://github.com/iamPratyusha/Milo",
+  issueUrlBase: "https://github.com/iamPratyusha/Milo/issues/new",
   privacyStatement:
     "Your hardware specs never leave your browser. All detection, parsing, memory math, and speed estimates run locally on your device.",
   sharePrivacyNote:
