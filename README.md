@@ -2,6 +2,8 @@
 
 Static Next.js application to check which local LLMs fit on a user's hardware and estimate token generation speed.
 
+**Live:** <https://milo-csb.pages.dev/>
+
 ## Scripts
 
 - `npm run dev` — Start development server
