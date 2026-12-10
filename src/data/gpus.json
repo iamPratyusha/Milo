@@ -1,0 +1,779 @@
+[
+  {
+    "id": "nvidia-gtx-1650",
+    "name": "NVIDIA GeForce GTX 1650",
+    "aliases": [
+      "NVIDIA GeForce GTX 1650",
+      "GeForce GTX 1650",
+      "GTX 1650",
+      "GTX 1650 4GB"
+    ],
+    "memoryGB": 4,
+    "bandwidthGBs": 128,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_16_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-gtx-1650-laptop",
+    "name": "NVIDIA GeForce GTX 1650 Laptop GPU",
+    "aliases": [
+      "NVIDIA GeForce GTX 1650 Laptop GPU",
+      "NVIDIA GeForce GTX 1650 with Max-Q Design",
+      "GeForce GTX 1650 Laptop",
+      "GTX 1650 Laptop",
+      "GTX 1650 Mobile"
+    ],
+    "memoryGB": 4,
+    "bandwidthGBs": 128,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_16_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-3060-12gb",
+    "name": "NVIDIA GeForce RTX 3060 (12 GB)",
+    "aliases": [
+      "NVIDIA GeForce RTX 3060",
+      "GeForce RTX 3060",
+      "RTX 3060",
+      "RTX 3060 12GB",
+      "NVIDIA GeForce RTX 3060 12GB"
+    ],
+    "memoryGB": 12,
+    "bandwidthGBs": 360,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_30_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-3060-laptop",
+    "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "aliases": [
+      "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "GeForce RTX 3060 Laptop GPU",
+      "RTX 3060 Laptop",
+      "RTX 3060 Laptop GPU",
+      "RTX 3060 Mobile"
+    ],
+    "memoryGB": 6,
+    "bandwidthGBs": 336,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_30_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-3060-ti",
+    "name": "NVIDIA GeForce RTX 3060 Ti",
+    "aliases": [
+      "NVIDIA GeForce RTX 3060 Ti",
+      "GeForce RTX 3060 Ti",
+      "RTX 3060 Ti"
+    ],
+    "memoryGB": 8,
+    "bandwidthGBs": 448,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_30_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-3070",
+    "name": "NVIDIA GeForce RTX 3070",
+    "aliases": [
+      "NVIDIA GeForce RTX 3070",
+      "GeForce RTX 3070",
+      "RTX 3070"
+    ],
+    "memoryGB": 8,
+    "bandwidthGBs": 448,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_30_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-3070-laptop",
+    "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "aliases": [
+      "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "GeForce RTX 3070 Laptop GPU",
+      "RTX 3070 Laptop",
+      "RTX 3070 Laptop GPU",
+      "RTX 3070 Mobile"
+    ],
+    "memoryGB": 8,
+    "bandwidthGBs": 448,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_30_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-3080-10gb",
+    "name": "NVIDIA GeForce RTX 3080 (10 GB)",
+    "aliases": [
+      "NVIDIA GeForce RTX 3080",
+      "GeForce RTX 3080",
+      "RTX 3080",
+      "RTX 3080 10GB"
+    ],
+    "memoryGB": 10,
+    "bandwidthGBs": 760,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_30_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-3080-12gb",
+    "name": "NVIDIA GeForce RTX 3080 (12 GB)",
+    "aliases": [
+      "NVIDIA GeForce RTX 3080 12GB",
+      "GeForce RTX 3080 12GB",
+      "RTX 3080 12GB"
+    ],
+    "memoryGB": 12,
+    "bandwidthGBs": 912,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_30_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-3080-laptop",
+    "name": "NVIDIA GeForce RTX 3080 Laptop GPU (16 GB)",
+    "aliases": [
+      "NVIDIA GeForce RTX 3080 Laptop GPU",
+      "GeForce RTX 3080 Laptop GPU",
+      "RTX 3080 Laptop",
+      "RTX 3080 Laptop GPU",
+      "RTX 3080 Mobile"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 448,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_30_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-3090",
+    "name": "NVIDIA GeForce RTX 3090",
+    "aliases": [
+      "NVIDIA GeForce RTX 3090",
+      "GeForce RTX 3090",
+      "RTX 3090",
+      "RTX 3090 24GB"
+    ],
+    "memoryGB": 24,
+    "bandwidthGBs": 936,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_30_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4050-laptop",
+    "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "aliases": [
+      "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "GeForce RTX 4050 Laptop GPU",
+      "RTX 4050 Laptop",
+      "RTX 4050 Laptop GPU",
+      "RTX 4050 Mobile"
+    ],
+    "memoryGB": 6,
+    "bandwidthGBs": 192,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4060",
+    "name": "NVIDIA GeForce RTX 4060",
+    "aliases": [
+      "NVIDIA GeForce RTX 4060",
+      "GeForce RTX 4060",
+      "RTX 4060",
+      "RTX 4060 Desktop"
+    ],
+    "memoryGB": 8,
+    "bandwidthGBs": 272,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4060-laptop",
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "aliases": [
+      "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "GeForce RTX 4060 Laptop GPU",
+      "RTX 4060 Laptop",
+      "RTX 4060 Laptop GPU",
+      "RTX 4060 Mobile"
+    ],
+    "memoryGB": 8,
+    "bandwidthGBs": 256,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4060-ti-8gb",
+    "name": "NVIDIA GeForce RTX 4060 Ti (8 GB)",
+    "aliases": [
+      "NVIDIA GeForce RTX 4060 Ti",
+      "GeForce RTX 4060 Ti",
+      "RTX 4060 Ti",
+      "RTX 4060 Ti 8GB"
+    ],
+    "memoryGB": 8,
+    "bandwidthGBs": 288,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4060-ti-16gb",
+    "name": "NVIDIA GeForce RTX 4060 Ti (16 GB)",
+    "aliases": [
+      "NVIDIA GeForce RTX 4060 Ti 16GB",
+      "GeForce RTX 4060 Ti 16GB",
+      "RTX 4060 Ti 16GB"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 288,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4070",
+    "name": "NVIDIA GeForce RTX 4070",
+    "aliases": [
+      "NVIDIA GeForce RTX 4070",
+      "GeForce RTX 4070",
+      "RTX 4070",
+      "RTX 4070 Desktop"
+    ],
+    "memoryGB": 12,
+    "bandwidthGBs": 504,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4070-laptop",
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "aliases": [
+      "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "GeForce RTX 4070 Laptop GPU",
+      "RTX 4070 Laptop",
+      "RTX 4070 Laptop GPU",
+      "RTX 4070 Mobile"
+    ],
+    "memoryGB": 8,
+    "bandwidthGBs": 256,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4070-ti-super",
+    "name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "aliases": [
+      "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "NVIDIA GeForce RTX 4070 Ti Super",
+      "GeForce RTX 4070 Ti SUPER",
+      "RTX 4070 Ti SUPER",
+      "RTX 4070 Ti Super"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 672,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4080",
+    "name": "NVIDIA GeForce RTX 4080",
+    "aliases": [
+      "NVIDIA GeForce RTX 4080",
+      "GeForce RTX 4080",
+      "RTX 4080",
+      "RTX 4080 Desktop"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 716.8,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4080-super",
+    "name": "NVIDIA GeForce RTX 4080 SUPER",
+    "aliases": [
+      "NVIDIA GeForce RTX 4080 SUPER",
+      "NVIDIA GeForce RTX 4080 Super",
+      "GeForce RTX 4080 SUPER",
+      "RTX 4080 SUPER",
+      "RTX 4080 Super"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 736,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4080-laptop",
+    "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "aliases": [
+      "NVIDIA GeForce RTX 4080 Laptop GPU",
+      "GeForce RTX 4080 Laptop GPU",
+      "RTX 4080 Laptop",
+      "RTX 4080 Laptop GPU",
+      "RTX 4080 Mobile"
+    ],
+    "memoryGB": 12,
+    "bandwidthGBs": 432,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4090",
+    "name": "NVIDIA GeForce RTX 4090",
+    "aliases": [
+      "NVIDIA GeForce RTX 4090",
+      "GeForce RTX 4090",
+      "RTX 4090",
+      "RTX 4090 24GB"
+    ],
+    "memoryGB": 24,
+    "bandwidthGBs": 1008,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-4090-laptop",
+    "name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+    "aliases": [
+      "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "GeForce RTX 4090 Laptop GPU",
+      "RTX 4090 Laptop",
+      "RTX 4090 Laptop GPU",
+      "RTX 4090 Mobile"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 576,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_40_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-5060-ti-16gb",
+    "name": "NVIDIA GeForce RTX 5060 Ti (16 GB)",
+    "aliases": [
+      "NVIDIA GeForce RTX 5060 Ti",
+      "NVIDIA GeForce RTX 5060 Ti 16GB",
+      "GeForce RTX 5060 Ti",
+      "RTX 5060 Ti 16GB"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 448,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_50_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-5070",
+    "name": "NVIDIA GeForce RTX 5070",
+    "aliases": [
+      "NVIDIA GeForce RTX 5070",
+      "GeForce RTX 5070",
+      "RTX 5070",
+      "RTX 5070 Desktop"
+    ],
+    "memoryGB": 12,
+    "bandwidthGBs": 672,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_50_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-5070-laptop",
+    "name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "aliases": [
+      "NVIDIA GeForce RTX 5070 Laptop GPU",
+      "GeForce RTX 5070 Laptop GPU",
+      "RTX 5070 Laptop",
+      "RTX 5070 Laptop GPU",
+      "RTX 5070 Mobile"
+    ],
+    "memoryGB": 8,
+    "bandwidthGBs": 384,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_50_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-5070-ti",
+    "name": "NVIDIA GeForce RTX 5070 Ti",
+    "aliases": [
+      "NVIDIA GeForce RTX 5070 Ti",
+      "GeForce RTX 5070 Ti",
+      "RTX 5070 Ti",
+      "RTX 5070 Ti Desktop"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 896,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_50_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-5070-ti-laptop",
+    "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "aliases": [
+      "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "GeForce RTX 5070 Ti Laptop GPU",
+      "RTX 5070 Ti Laptop",
+      "RTX 5070 Ti Laptop GPU",
+      "RTX 5070 Ti Mobile"
+    ],
+    "memoryGB": 12,
+    "bandwidthGBs": 672,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_50_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-5080",
+    "name": "NVIDIA GeForce RTX 5080",
+    "aliases": [
+      "NVIDIA GeForce RTX 5080",
+      "GeForce RTX 5080",
+      "RTX 5080",
+      "RTX 5080 Desktop"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 960,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_50_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-5080-laptop",
+    "name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "aliases": [
+      "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "GeForce RTX 5080 Laptop GPU",
+      "RTX 5080 Laptop",
+      "RTX 5080 Laptop GPU",
+      "RTX 5080 Mobile"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 896,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_50_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-5090",
+    "name": "NVIDIA GeForce RTX 5090",
+    "aliases": [
+      "NVIDIA GeForce RTX 5090",
+      "GeForce RTX 5090",
+      "RTX 5090",
+      "RTX 5090 32GB"
+    ],
+    "memoryGB": 32,
+    "bandwidthGBs": 1792,
+    "backend": "cuda",
+    "formFactor": "desktop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_50_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "nvidia-rtx-5090-laptop",
+    "name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "aliases": [
+      "NVIDIA GeForce RTX 5090 Laptop GPU",
+      "GeForce RTX 5090 Laptop GPU",
+      "RTX 5090 Laptop",
+      "RTX 5090 Laptop GPU",
+      "RTX 5090 Mobile"
+    ],
+    "memoryGB": 24,
+    "bandwidthGBs": 896,
+    "backend": "cuda",
+    "formFactor": "laptop",
+    "vendor": "nvidia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GeForce_50_series",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "amd-rx-6600",
+    "name": "AMD Radeon RX 6600",
+    "aliases": [
+      "AMD Radeon RX 6600",
+      "AMD Radeon(TM) RX 6600",
+      "Radeon RX 6600",
+      "RX 6600"
+    ],
+    "memoryGB": 8,
+    "bandwidthGBs": 224,
+    "backend": "rocm",
+    "formFactor": "desktop",
+    "vendor": "amd",
+    "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6600.html",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "amd-rx-6700-xt",
+    "name": "AMD Radeon RX 6700 XT",
+    "aliases": [
+      "AMD Radeon RX 6700 XT",
+      "AMD Radeon(TM) RX 6700 XT",
+      "Radeon RX 6700 XT",
+      "RX 6700 XT"
+    ],
+    "memoryGB": 12,
+    "bandwidthGBs": 384,
+    "backend": "rocm",
+    "formFactor": "desktop",
+    "vendor": "amd",
+    "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6700-xt.html",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "amd-rx-6800",
+    "name": "AMD Radeon RX 6800",
+    "aliases": [
+      "AMD Radeon RX 6800",
+      "AMD Radeon(TM) RX 6800",
+      "Radeon RX 6800",
+      "RX 6800"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 512,
+    "backend": "rocm",
+    "formFactor": "desktop",
+    "vendor": "amd",
+    "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6800.html",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "amd-rx-6800-xt",
+    "name": "AMD Radeon RX 6800 XT",
+    "aliases": [
+      "AMD Radeon RX 6800 XT",
+      "AMD Radeon(TM) RX 6800 XT",
+      "Radeon RX 6800 XT",
+      "RX 6800 XT"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 512,
+    "backend": "rocm",
+    "formFactor": "desktop",
+    "vendor": "amd",
+    "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6800-xt.html",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "amd-rx-6900-xt",
+    "name": "AMD Radeon RX 6900 XT",
+    "aliases": [
+      "AMD Radeon RX 6900 XT",
+      "AMD Radeon(TM) RX 6900 XT",
+      "Radeon RX 6900 XT",
+      "RX 6900 XT"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 512,
+    "backend": "rocm",
+    "formFactor": "desktop",
+    "vendor": "amd",
+    "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6900-xt.html",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "amd-rx-7600",
+    "name": "AMD Radeon RX 7600",
+    "aliases": [
+      "AMD Radeon RX 7600",
+      "AMD Radeon(TM) RX 7600",
+      "Radeon RX 7600",
+      "RX 7600"
+    ],
+    "memoryGB": 8,
+    "bandwidthGBs": 288,
+    "backend": "rocm",
+    "formFactor": "desktop",
+    "vendor": "amd",
+    "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600.html",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "amd-rx-7600-xt",
+    "name": "AMD Radeon RX 7600 XT",
+    "aliases": [
+      "AMD Radeon RX 7600 XT",
+      "AMD Radeon(TM) RX 7600 XT",
+      "Radeon RX 7600 XT",
+      "RX 7600 XT"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 288,
+    "backend": "rocm",
+    "formFactor": "desktop",
+    "vendor": "amd",
+    "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600-xt.html",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "amd-rx-7700-xt",
+    "name": "AMD Radeon RX 7700 XT",
+    "aliases": [
+      "AMD Radeon RX 7700 XT",
+      "AMD Radeon(TM) RX 7700 XT",
+      "Radeon RX 7700 XT",
+      "RX 7700 XT"
+    ],
+    "memoryGB": 12,
+    "bandwidthGBs": 432,
+    "backend": "rocm",
+    "formFactor": "desktop",
+    "vendor": "amd",
+    "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7700-xt.html",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "amd-rx-7800-xt",
+    "name": "AMD Radeon RX 7800 XT",
+    "aliases": [
+      "AMD Radeon RX 7800 XT",
+      "AMD Radeon(TM) RX 7800 XT",
+      "Radeon RX 7800 XT",
+      "RX 7800 XT"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 624,
+    "backend": "rocm",
+    "formFactor": "desktop",
+    "vendor": "amd",
+    "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "amd-rx-7900-gre",
+    "name": "AMD Radeon RX 7900 GRE",
+    "aliases": [
+      "AMD Radeon RX 7900 GRE",
+      "AMD Radeon(TM) RX 7900 GRE",
+      "Radeon RX 7900 GRE",
+      "RX 7900 GRE"
+    ],
+    "memoryGB": 16,
+    "bandwidthGBs": 576,
+    "backend": "rocm",
+    "formFactor": "desktop",
+    "vendor": "amd",
+    "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900-gre.html",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "amd-rx-7900-xt",
+    "name": "AMD Radeon RX 7900 XT",
+    "aliases": [
+      "AMD Radeon RX 7900 XT",
+      "AMD Radeon(TM) RX 7900 XT",
+      "Radeon RX 7900 XT",
+      "RX 7900 XT"
+    ],
+    "memoryGB": 20,
+    "bandwidthGBs": 800,
+    "backend": "rocm",
+    "formFactor": "desktop",
+    "vendor": "amd",
+    "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xt.html",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "amd-rx-7900-xtx",
+    "name": "AMD Radeon RX 7900 XTX",
+    "aliases": [
+      "AMD Radeon RX 7900 XTX",
+      "AMD Radeon(TM) RX 7900 XTX",
+      "Radeon RX 7900 XTX",
+      "RX 7900 XTX"
+    ],
+    "memoryGB": 24,
+    "bandwidthGBs": 960,
+    "backend": "rocm",
+    "formFactor": "desktop",
+    "vendor": "amd",
+    "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html",
+    "checkedOn": "2026-12-10"
+  }
+]

@@ -1,0 +1,4 @@
+PS C:\Users\alex> Get-CimInstance Win32_VideoController
+Name       : Custom Experimental GPU X1
+AdapterRAM : 4293967295
+RAM_GB: 32

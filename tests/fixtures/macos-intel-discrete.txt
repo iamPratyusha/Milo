@@ -1,0 +1,9 @@
+Graphics/Displays:
+
+    AMD Radeon RX 6800 XT:
+
+      Chipset Model: AMD Radeon RX 6800 XT
+      Type: GPU
+      Bus: PCIe
+      VRAM (Total): 16 GB
+Memory: 32 GB

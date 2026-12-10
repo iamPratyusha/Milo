@@ -1,0 +1,306 @@
+[
+  {
+    "id": "apple-m1",
+    "name": "Apple M1",
+    "aliases": [
+      "Apple M1",
+      "M1",
+      "Apple M1 GPU"
+    ],
+    "memoryOptionsGB": [8, 16],
+    "defaultMemoryGB": 8,
+    "bandwidthGBs": 68.25,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apple_silicon",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m1-pro",
+    "name": "Apple M1 Pro",
+    "aliases": [
+      "Apple M1 Pro",
+      "M1 Pro",
+      "Apple M1 Pro GPU"
+    ],
+    "memoryOptionsGB": [16, 32],
+    "defaultMemoryGB": 16,
+    "bandwidthGBs": 200,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/111902",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m1-max",
+    "name": "Apple M1 Max",
+    "aliases": [
+      "Apple M1 Max",
+      "M1 Max",
+      "Apple M1 Max GPU"
+    ],
+    "memoryOptionsGB": [32, 64],
+    "defaultMemoryGB": 32,
+    "bandwidthGBs": 400,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/111902",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m1-ultra",
+    "name": "Apple M1 Ultra",
+    "aliases": [
+      "Apple M1 Ultra",
+      "M1 Ultra",
+      "Apple M1 Ultra GPU"
+    ],
+    "memoryOptionsGB": [64, 128],
+    "defaultMemoryGB": 64,
+    "bandwidthGBs": 800,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/111900",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m2",
+    "name": "Apple M2",
+    "aliases": [
+      "Apple M2",
+      "M2",
+      "Apple M2 GPU"
+    ],
+    "memoryOptionsGB": [8, 16, 24],
+    "defaultMemoryGB": 8,
+    "bandwidthGBs": 100,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/111869",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m2-pro",
+    "name": "Apple M2 Pro",
+    "aliases": [
+      "Apple M2 Pro",
+      "M2 Pro",
+      "Apple M2 Pro GPU"
+    ],
+    "memoryOptionsGB": [16, 32],
+    "defaultMemoryGB": 16,
+    "bandwidthGBs": 200,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/111340",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m2-max",
+    "name": "Apple M2 Max",
+    "aliases": [
+      "Apple M2 Max",
+      "M2 Max",
+      "Apple M2 Max GPU"
+    ],
+    "memoryOptionsGB": [32, 64, 96],
+    "defaultMemoryGB": 32,
+    "bandwidthGBs": 400,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/111340",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m2-ultra",
+    "name": "Apple M2 Ultra",
+    "aliases": [
+      "Apple M2 Ultra",
+      "M2 Ultra",
+      "Apple M2 Ultra GPU"
+    ],
+    "memoryOptionsGB": [64, 128, 192],
+    "defaultMemoryGB": 64,
+    "bandwidthGBs": 800,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/111835",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m3",
+    "name": "Apple M3",
+    "aliases": [
+      "Apple M3",
+      "M3",
+      "Apple M3 GPU"
+    ],
+    "memoryOptionsGB": [8, 16, 24],
+    "defaultMemoryGB": 8,
+    "bandwidthGBs": 100,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/117735",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m3-pro",
+    "name": "Apple M3 Pro",
+    "aliases": [
+      "Apple M3 Pro",
+      "M3 Pro",
+      "Apple M3 Pro GPU"
+    ],
+    "memoryOptionsGB": [18, 36],
+    "defaultMemoryGB": 18,
+    "bandwidthGBs": 150,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/117737",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m3-max",
+    "name": "Apple M3 Max",
+    "aliases": [
+      "Apple M3 Max",
+      "M3 Max",
+      "Apple M3 Max GPU"
+    ],
+    "memoryOptionsGB": [36, 48, 64, 96, 128],
+    "defaultMemoryGB": 36,
+    "bandwidthGBs": 400,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/117737",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m3-ultra",
+    "name": "Apple M3 Ultra",
+    "aliases": [
+      "Apple M3 Ultra",
+      "M3 Ultra",
+      "Apple M3 Ultra GPU"
+    ],
+    "memoryOptionsGB": [96, 256, 512],
+    "defaultMemoryGB": 96,
+    "bandwidthGBs": 819,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://www.apple.com/newsroom/2025/03/apple-reveals-m3-ultra-taking-apple-silicon-to-a-new-extreme/",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m4",
+    "name": "Apple M4",
+    "aliases": [
+      "Apple M4",
+      "M4",
+      "Apple M4 GPU"
+    ],
+    "memoryOptionsGB": [16, 24, 32],
+    "defaultMemoryGB": 16,
+    "bandwidthGBs": 120,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/121552",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m4-pro",
+    "name": "Apple M4 Pro",
+    "aliases": [
+      "Apple M4 Pro",
+      "M4 Pro",
+      "Apple M4 Pro GPU"
+    ],
+    "memoryOptionsGB": [24, 48, 64],
+    "defaultMemoryGB": 24,
+    "bandwidthGBs": 273,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/121555",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m4-max",
+    "name": "Apple M4 Max",
+    "aliases": [
+      "Apple M4 Max",
+      "M4 Max",
+      "Apple M4 Max GPU"
+    ],
+    "memoryOptionsGB": [36, 48, 64, 128],
+    "defaultMemoryGB": 36,
+    "bandwidthGBs": 546,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://support.apple.com/en-us/121553",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m5",
+    "name": "Apple M5",
+    "aliases": [
+      "Apple M5",
+      "M5",
+      "Apple M5 GPU"
+    ],
+    "memoryOptionsGB": [16, 24, 32],
+    "defaultMemoryGB": 16,
+    "bandwidthGBs": 153,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://www.apple.com/macbook-air/specs/",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m5-pro",
+    "name": "Apple M5 Pro",
+    "aliases": [
+      "Apple M5 Pro",
+      "M5 Pro",
+      "Apple M5 Pro GPU"
+    ],
+    "memoryOptionsGB": [24, 48, 64],
+    "defaultMemoryGB": 24,
+    "bandwidthGBs": 307,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://www.apple.com/macbook-pro/liquid-retina-xdr-display/specs/",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m5-max",
+    "name": "Apple M5 Max",
+    "aliases": [
+      "Apple M5 Max",
+      "M5 Max",
+      "Apple M5 Max GPU"
+    ],
+    "memoryOptionsGB": [36, 48, 64, 128],
+    "defaultMemoryGB": 36,
+    "bandwidthGBs": 614,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://www.apple.com/macbook-pro/liquid-retina-xdr-display/specs/",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "apple-m5-ultra",
+    "name": "Apple M5 Ultra",
+    "aliases": [
+      "Apple M5 Ultra",
+      "M5 Ultra",
+      "Apple M5 Ultra GPU"
+    ],
+    "memoryOptionsGB": [96, 256, 512],
+    "defaultMemoryGB": 96,
+    "bandwidthGBs": 1200,
+    "backend": "metal",
+    "vendor": "apple",
+    "sourceUrl": "https://www.apple.com/mac-studio/specs/",
+    "checkedOn": "2026-12-10"
+  }
+]

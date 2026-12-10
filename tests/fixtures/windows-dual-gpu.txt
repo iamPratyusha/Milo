@@ -1,0 +1,6 @@
+PS C:\Users\alex> Get-CimInstance Win32_VideoController | Select-Object Name, AdapterRAM
+Name                           AdapterRAM
+----                           ----------
+Intel(R) UHD Graphics          1073741824
+NVIDIA GeForce RTX 4060 Laptop GPU 4293967295
+RAM_GB: 16

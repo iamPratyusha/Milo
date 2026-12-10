@@ -1,0 +1,3 @@
+user@workstation:~$ nvidia-smi --query-gpu=name,memory.total --format=csv,noheader && lspci | grep -i vga && head -n1 /proc/meminfo
+NVIDIA: GeForce RTX 4060, 8192 MiB
+MemTotal:       32873472 kB

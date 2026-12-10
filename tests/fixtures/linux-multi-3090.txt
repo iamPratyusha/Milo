@@ -1,0 +1,4 @@
+$ nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
+NVIDIA GeForce RTX 3090, 24576 MiB
+NVIDIA GeForce RTX 3090, 24576 MiB
+RAM_GB: 64

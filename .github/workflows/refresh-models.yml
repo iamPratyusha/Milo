@@ -1,0 +1,50 @@
+name: Refresh model catalog
+
+on:
+  schedule:
+    # Every Monday at 06:00 UTC
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+# Least privilege: only need write access to push the refreshed data back.
+permissions:
+  contents: write
+
+# Never let two refreshes run at the same time.
+concurrency:
+  group: refresh-models
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh model catalog
+        run: node scripts/refresh-models.mjs --if-stale 7
+
+      - name: Validate data
+        run: npm run check:data
+
+      - name: Commit and push changes
+        run: |
+          if [ -z "$(git status --porcelain -- src/data)" ]; then
+            echo "No catalog changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/models.json src/data/gpus.json src/data/chips.json src/data/site.ts
+          git commit -m "chore(data): weekly model catalog refresh"
+          git push origin "HEAD:${{ github.ref_name }}"
